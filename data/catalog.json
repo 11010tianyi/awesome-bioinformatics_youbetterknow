@@ -1649,6 +1649,35 @@
     "stars_snapshot_2026_05_24": 599
   },
   {
+    "name": "lobster",
+    "type": "single-cell-library",
+    "url": "https://github.com/the-omics-os/lobster",
+    "github": "the-omics-os/lobster",
+    "tags": [
+      "auto-discovered",
+      "agent-skills",
+      "agents",
+      "bioinformatics",
+      "langgraph",
+      "lobster",
+      "mcp-server",
+      "omics",
+      "proteomics"
+    ],
+    "description": "The self-evolving agentic framework for bioinformatics",
+    "homepage": "https://www.lobsterbio.com/",
+    "discovered": true,
+    "discovered_at": "2026-12-14",
+    "discovery_source": "GitHub Search API",
+    "discovery_reason": "topic:bioinformatics; stars:178; text:bioinformatics+workflow",
+    "language": "Python",
+    "license": "NOASSERTION",
+    "updated_at": "2026-12-14T14:42:14Z",
+    "pushed_at": "2026-12-11T17:51:11Z",
+    "forks_snapshot": 26,
+    "stars_snapshot_2026_12_14": 178
+  },
+  {
     "name": "medical-research-skills",
     "type": "single-cell-library",
     "url": "https://github.com/aipoch/medical-research-skills",
