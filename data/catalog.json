@@ -1390,6 +1390,35 @@
     "stars_snapshot_2026_05_19": 1205
   },
   {
+    "name": "biomcp",
+    "type": "variant-toolkit",
+    "url": "https://github.com/genomoncology/biomcp",
+    "github": "genomoncology/biomcp",
+    "tags": [
+      "auto-discovered",
+      "ai",
+      "ai-agents",
+      "bioinformatics",
+      "biomedical",
+      "chatgpt",
+      "claude",
+      "cli",
+      "clinical-trials"
+    ],
+    "description": "Free biomedical MCP server and command line tool. Search PubMed, ClinicalTrials.gov, ClinVar, openFDA and more from Claude, ChatGPT or any AI agent.",
+    "homepage": "https://biomcp.org/",
+    "discovered": true,
+    "discovered_at": "2026-12-22",
+    "discovery_source": "GitHub Search API",
+    "discovery_reason": "topic:bioinformatics; stars:701; text:bioinformatics+tool",
+    "language": "Rust",
+    "license": "MIT",
+    "updated_at": "2026-12-21T22:21:12Z",
+    "pushed_at": "2026-12-21T17:01:19Z",
+    "forks_snapshot": 125,
+    "stars_snapshot_2026_12_22": 701
+  },
+  {
     "name": "Clair3",
     "type": "ai-variant-caller",
     "url": "https://github.com/HKU-BAL/Clair3",
