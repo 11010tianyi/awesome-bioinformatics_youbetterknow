@@ -2272,6 +2272,35 @@
     "stars_snapshot_2026_05_26": 327
   },
   {
+    "name": "pymol",
+    "type": "protein-structure-ai",
+    "url": "https://github.com/alicesystems66/pymol",
+    "github": "alicesystems66/pymol",
+    "tags": [
+      "auto-discovered",
+      "agile-pymol",
+      "computational-biology",
+      "proteins",
+      "pymol",
+      "pymol-cad",
+      "pymol-cfd",
+      "pymol-desktop",
+      "pymol-extension"
+    ],
+    "description": "PyMOL from Schrödinger gives researchers a molecular visualization system for Windows, with ray-traced rendering and a Python scripting layer for structural analysis.",
+    "homepage": "https://alicesystems66.github.io/pymol/",
+    "discovered": true,
+    "discovered_at": "2026-12-29",
+    "discovery_source": "GitHub Search API",
+    "discovery_reason": "topic:computational-biology; stars:684; text:molecular+analysis",
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "updated_at": "2026-12-29T08:04:53Z",
+    "pushed_at": "2026-12-28T12:08:56Z",
+    "forks_snapshot": 0,
+    "stars_snapshot_2026_12_29": 684
+  },
+  {
     "name": "pypdb",
     "type": "protein-structure-ai",
     "url": "https://github.com/williamgilpin/pypdb",
